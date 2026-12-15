@@ -36,7 +36,7 @@ end
 
 function gwt
     # Interactive remove path
-    if test "$argv[1]" = "remove" -o "$argv[1]" = "rm"
+    if contains -- "$argv[1]" remove rm
         set -l tmpfile (mktemp)
         __gwt_run $argv | tee $tmpfile
         set -l exit_code $status
