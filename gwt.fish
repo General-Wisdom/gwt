@@ -65,7 +65,7 @@ function gwt
                 return 1
             end
         else
-            echo $output
+            printf '%s\n' $output
         end
         return $exit_code
     end
